@@ -1,3 +1,5 @@
+# Summary
+
 Sequentium provides a Command Line Interface (CLI) for convenient usage from your terminal.
 
 ```text
@@ -26,6 +28,6 @@ sequence options:
 For help with a specific command, see: `sequence help <command>`
 ```
 
-## List of sequences
+# List of sequences
 
-## Working with sequences
+# Working with sequences
