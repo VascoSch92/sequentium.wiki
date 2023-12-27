@@ -31,3 +31,17 @@ For help with a specific command, see: `sequence help <command>`
 # List of sequences
 
 # Working with sequences
+
+## Retrieve one element sequence
+
+To retrieve the element of a sequence at a given index, you can execute the following commands:
+
+```text
+sequence FibonacciNumbers --at 8
+>>> 21
+```
+or 
+```
+sequence FibonacciNumbers -a 8
+>>> 21
+```
