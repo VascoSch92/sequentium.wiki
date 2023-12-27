@@ -32,7 +32,27 @@ For help with a specific command, see: `sequence help <command>`
 
 # Working with sequences
 
-## Retrieve one element sequence
+## Getting sequence length
+
+To get the sequence length you can execute the following commands:
+```text
+sequence HeegnerNumebrs --length
+>>> 9
+```
+
+or 
+
+```text
+sequence HeegnerNumbers -l
+>>> 9
+```
+Note what happens if we try to retrieve the length of an infinite sequence:
+
+```text
+sequence FibonacciNumbers --length
+>>> inf
+```
+## Single element retrieval in a sequence
 
 To retrieve the element of a sequence at a given index, you can execute the following commands:
 
