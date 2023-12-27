@@ -1,1 +1,31 @@
-WIP
+Sequentium provides a Command Line Interface (CLI) for convenient usage from your terminal.
+
+```text
+usage: Sequentium [-h] [-v] [--list {integer,generalised} [{integer,generalised} ...]] [-a AT] [-l] [--start START] [--stop STOP] [--step STEP] [-c CONTAINS] [sequence]
+
+Sequentium is a user-friendly package that implements various well-known sequences, providing a seamless and intuitive experience for the user
+
+positional arguments:
+  sequence              Specify the name or identifier of the sequence to operate on.
+
+options:
+  -h, --help            show this help message and exit
+  -v, --version         Display the version information.
+  --list {integer,generalised} [{integer,generalised} ...]
+                        List of implemented sequences.
+
+sequence options:
+  -a AT, --at AT        Retrieve the term at the specified index in the sequence.
+  -l, --length          Display the length of the sequence.
+  --start START         Define the starting point of the sequence.
+  --stop STOP           End point of the sequence (excluded).
+  --step STEP           Step size for iterating through the sequence.
+  -c CONTAINS, --contains CONTAINS
+                        Check if the sequence contains a specific value.
+
+For help with a specific command, see: `sequence help <command>`
+```
+
+## List of sequences
+
+## Working with sequences
