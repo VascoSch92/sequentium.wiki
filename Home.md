@@ -6,4 +6,4 @@ The package is based on the following three principles:
 - Intuitiveness
 
 
-If you would like to contribute to the package with your preferred sequence or suggest something else, please refer to the wiki's 'How to Contribute' section [here](https://github.com/VascoSch92/sequentium/wiki/How-to-contribuite).
+If you would like to contribute to the package with your preferred sequence or suggest something else, please refer to the wiki's _How to Contribute_ section [here](https://github.com/VascoSch92/sequentium/wiki/How-to-contribuite).
