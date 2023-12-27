@@ -32,22 +32,21 @@ For help with a specific command, see: `sequence help <command>`
 
 # Working with sequences
 
-## Getting sequence length
+## Retrieving sequence length
 
-To get the sequence length you can execute the following commands:
+To obtain the length of a sequence, you can execute the following commands:
 ```text
 sequence HeegnerNumebrs --length
 >>> 9
 ```
 
 or 
-
 ```text
 sequence HeegnerNumbers -l
 >>> 9
 ```
-Note what happens if we try to retrieve the length of an infinite sequence:
 
+Consider what occurs when attempting to determine the length of an infinite sequence
 ```text
 sequence FibonacciNumbers --length
 >>> inf
@@ -64,4 +63,22 @@ or
 ```
 sequence FibonacciNumbers -a 8
 >>> 21
+```
+
+## Checking membership in a sequence
+
+To checks if an element appears in a given sequence you can run the following commands:
+```text
+sequence FibonacciSequence --contains 7
+>> False
+sequence FibonacciNumbers --contains 21
+>> True
+```
+
+or
+```text
+sequence FibonacciSequence -c 7
+>> False
+sequence FibonacciNumbers -c 21
+>> True
 ```
